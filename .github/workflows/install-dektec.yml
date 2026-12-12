@@ -16,5 +16,5 @@ jobs:
     steps:
     - uses: actions/checkout@master            
     - run: |
-        .\install-dektec.ps1 -GitHubActions -NoPause
+        .\install-dektec.ps1 -GitHubActions -NoPause -NoDrivers
         Get-ChildItem -Recurse 'C:\Program Files*\*dektec*'
